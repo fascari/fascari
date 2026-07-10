@@ -1,6 +1,6 @@
 # Felipe Ascari
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&weight=400&size=28&pause=1200&color=33FF33&center=false&vCenter=true&width=600&lines=%3E+Senior+Software+Engineer;%3E+Go+%E2%80%A2+AWS+%E2%80%A2+Event-Driven+Systems;%3E+Fintech+%E2%80%A2+Blockchain+%E2%80%A2+Web3;%3E+writing+Go+since+2022_)](https://felipeascari.dev)
+Senior Go Engineer · Distributed Systems · Financial Infrastructure
 
 ---
 
@@ -34,6 +34,7 @@ Hope you find something in these repos worth your time. Cheers. :beers:
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **Backend & messaging**
 
@@ -75,6 +76,7 @@ Hope you find something in these repos worth your time. Cheers. :beers:
 ![Copilot](https://img.shields.io/badge/Copilot%20CLI-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Grok](https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white)
+![Agentic Workflows](https://img.shields.io/badge/Agentic_Workflows-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
 ---
 
@@ -87,6 +89,7 @@ Each started as a question I could not answer cleanly at work. A repo to isolate
 | [cashback-platform](https://github.com/fascari/cashback-platform) | Go monorepo issuing cashback as ERC-20 tokens on Ethereum via go-ethereum and Solidity, with NATS JetStream and gRPC |
 | [tcp-message-processor](https://github.com/fascari/tcp-message-processor) | Stateful TCP server handling concurrent job distribution with cryptographic validation |
 | [exchange-crypto-service-api](https://github.com/fascari/exchange-crypto-service-api) | REST API for crypto exchange operations, covering order routing, rate handling and third-party integrations |
+| [token-swap-workbench](https://github.com/fascari/token-swap-workbench) | Go + React workbench for quoting, submitting and orchestrating bot transactions against a simulated Rust chain service |
 | [kv-store](https://github.com/fascari/kv-store) | Key-value store built from scratch, focused on correctness and the internals most databases abstract away |
 | [go-runtime-demo](https://github.com/fascari/go-runtime-demo) | Go runtime mechanics and blockchain primitives, kept minimal on purpose |
 | [offer-eligibility-service](https://github.com/fascari/offer-eligibility-service) | Rule engine for offer eligibility, designed around extensible business constraints |
