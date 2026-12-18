@@ -1,6 +1,4 @@
-# Felipe Ascari
-
-Senior Software Engineer · Go · Sistemas Distribuídos · Infraestrutura Financeira
+![Felipe Ascari, Senior Software Engineer. Go, Sistemas Distribuídos, Skills de agente](assets/banner.svg)
 
 [English](README.md) · Português
 
